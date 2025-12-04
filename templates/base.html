@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% block title %}Football App{% endblock %}</title>
+</head>
+<body>
+
+  <nav>
+    <a href="{{ url_for('index') }}">Home</a> |
+    <a href="{{ url_for('page1') }}">Top Teams</a> |
+    <a href="{{ url_for('page2') }}">Player Stats</a>
+  </nav>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer>
+    <small>Football Hub</small>
+  </footer>
+
+</body>
+</html>
